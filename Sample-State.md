@@ -1,4 +1,6 @@
 Sample State
+
+```js
 {
   entities: {
     albums: {
@@ -67,3 +69,4 @@ Sample State
     img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
   }
 }
+```
