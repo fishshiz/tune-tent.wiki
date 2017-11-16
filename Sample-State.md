@@ -1,29 +1,41 @@
 Sample State
-> {
+{
   entities: {
-    chirps: {
+    albums: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        title: "bluebirds like blueberries",
         author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        album_img_url: "album.img.com"
       },
       2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        id: 1,
+        title: "bluebirds like blueberries",
+        author_id: 11,
+        album_img_url: "album.img.com"
       },
       3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+        id: 1,
+        title: "bluebirds like blueberries",
+        author_id: 11,
+        album_img_url: "album.img.com"
       }
+    },
+    tracks: {
+      1: {
+        id: 1,
+        title: "Track Star",
+        album_id: 3,
+        track_order_id: 1,
+        audio_file: track_star.mp3
+      },
+      2: {
+        id: 1,
+        title: "Track Star",
+        album_id: 3,
+        track_order_id: 1,
+        audio_file: track_star.mp3
+      },
     },
     users: {
       11: {
@@ -47,8 +59,7 @@ Sample State
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username/password combination"]
   },
   session: {
     id: 57,
