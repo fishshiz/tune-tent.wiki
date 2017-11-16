@@ -2,31 +2,31 @@ React Component Hierarchy
 
 Functional Component Hierarchy
  * Root
-  * App
-   * NavBar
-   * MainPage
-   * Footer
+   * App
+     * NavBar
+     * MainPage
+     * Footer
 Session Form
  * SessionFormContainer
-  * SessionForm
+   * SessionForm
 Session Form
  * SessionFormContainer
-  * SessionForm
+   * SessionForm
 Dashboard
- * AlbumContainer
-  * AlbumItem
-  * TrackItem
+  * AlbumContainer
+    * AlbumItem
+    * TrackItem
 User Page
  *BannerPhoto
- * AlbumContainer
-  * AlbumItem
-  * TrackItem
+  * AlbumContainer
+    * AlbumItem
+    * TrackItem
 Album Page
  *TrackContainer
-  *TrackItem
+    *TrackItem
 Track Form
  *TrackFormContainer
 User Search
  *UserSearchIndexContainer
-  *UserSearchIndex
-   *UserSearchIndexItem
+    *UserSearchIndex
+      *UserSearchIndexItem
