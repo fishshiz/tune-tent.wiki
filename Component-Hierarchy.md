@@ -8,19 +8,16 @@ Functional Component Hierarchy
      * Footer
 Session Form
  * SessionFormContainer
-   * SessionForm
-Session Form
- * SessionFormContainer
-   * SessionForm
+    * SessionForm
 Dashboard
   * AlbumContainer
     * AlbumItem
     * TrackItem
 User Page
- *BannerPhoto
-  * AlbumContainer
-    * AlbumItem
-    * TrackItem
+    *BannerPhoto
+    * AlbumContainer
+      * AlbumItem
+      * TrackItem
 Album Page
  *TrackContainer
     *TrackItem
