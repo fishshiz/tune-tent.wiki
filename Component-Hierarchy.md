@@ -17,19 +17,19 @@ Dashboard
     * TrackItem
 
 User Page
-    *BannerPhoto
-    * AlbumContainer
-      * AlbumItem
-      * TrackItem
+  *BannerPhoto
+  * AlbumContainer
+    * AlbumItem
+    * TrackItem
 
 Album Page
-   *TrackContainer
-      *TrackItem
+  *TrackContainer
+    *TrackItem
 
 Track Form
    *TrackFormContainer
 
 User Search
    *UserSearchIndexContainer
-      *UserSearchIndex
-        *UserSearchIndexItem
+     *UserSearchIndex
+       *UserSearchIndexItem
