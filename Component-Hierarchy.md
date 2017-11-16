@@ -6,24 +6,30 @@ Functional Component Hierarchy
      * NavBar
      * MainPage
      * Footer
+
 Session Form
  * SessionFormContainer
     * SessionForm
+
 Dashboard
   * AlbumContainer
     * AlbumItem
     * TrackItem
+
 User Page
     *BannerPhoto
     * AlbumContainer
       * AlbumItem
       * TrackItem
+
 Album Page
- *TrackContainer
-    *TrackItem
+   *TrackContainer
+      *TrackItem
+
 Track Form
- *TrackFormContainer
+   *TrackFormContainer
+
 User Search
- *UserSearchIndexContainer
-    *UserSearchIndex
-      *UserSearchIndexItem
+   *UserSearchIndexContainer
+      *UserSearchIndex
+        *UserSearchIndexItem
