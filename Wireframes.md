@@ -1,5 +1,5 @@
 Wireframes
-![](https://imgur.com/f4Up2Ed)
+![Artist Page](https://imgur.com/f4Up2Ed)
 ![](https://imgur.com/f6mmYqZ)
 ![](https://imgur.com/JaqP1AJ)
 ![](https://imgur.com/7hTVKZs)
