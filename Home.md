@@ -1,5 +1,5 @@
 Welcome to the tune-tent wiki!
-![](https://imgur.com/g8oNvtc.png)
+![](https://imgur.com/QVEjVOs.png)
 
 # TuneTent Proposal
 
