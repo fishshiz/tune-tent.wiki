@@ -12,12 +12,13 @@ Session Form
 
  * SessionFormContainer
     * SessionForm
+    * Route- `/#/signin` and `/#/signup`
+    * State- `errors.login`
 
 Dashboard
 
-  * AlbumContainer
+  * AlbumIndexContainer
     * AlbumItem
-    * TrackItem
 
 User Page
 
