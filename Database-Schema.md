@@ -18,6 +18,8 @@
 | create at       | datetime      | not null                  |
 | updated at      | datetime      | not null                  |
 
+
+
 ##Albums
 | column name     | data type     | Details                   |
 | --------------- |:-------------:| -------------------------:|
@@ -29,6 +31,8 @@
 | genre           | string        | optional                  |
 | create at       | datetime      | not null                  |
 | updated at      | datetime      | not null                  |
+
+
 
 ##Tracks
 | column name     | data type     | Details                   |
