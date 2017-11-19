@@ -1,6 +1,6 @@
-#DB Schema
+# DB Schema
 
-##Users
+## Users
 
 | column name     | data type     | Details                   |
 | --------------- |:-------------:| -------------------------:|
@@ -20,7 +20,9 @@
 
 ---
 
-##Albums
+## Albums
+
+
 | column name     | data type     | Details                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
@@ -34,7 +36,9 @@
 
 ---
 
-##Tracks
+## Tracks
+
+
 | column name     | data type     | Details                   |
 | --------------- |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
