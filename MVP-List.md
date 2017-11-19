@@ -5,13 +5,17 @@ Tune Tent is a Bandcamp clone that allows users to stream, purchase, and sell mu
 2. A production README
 3. Hosting on Heroku
 4. Artist page
-    * Customizable banner/profile images and color scheme by artist
-    * Price management
+    * Customizable profile image
+    * Bio
+    * Social Media Links
+    * Album links
     * Styling
 5. Song player
-    * Each artist page has a song player
+    * Each album page has a song player
     * Music player is nested in track links, there is no universal player (a la Soundcloud)
+    * Dashboard has 'featured tracks' accessible through clickable album images
 6. Search
     * Search for users/albums with universal search bar
+    * There is no search results page. Matching search results pop up on the bar in real time.
 7. Upload/download songs
-    * Artist can upload songs, anyone can download songs
+    * Anyone can upload songs, anyone can download others songs from album show page.
