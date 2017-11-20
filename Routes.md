@@ -4,7 +4,7 @@ Frontend Routes
   * `/login`
   * `/signup`
   * `/dashboard`
-  * `/artists/:artistId/albums` Artist page
-  * `/artists/:artistId/albums/albumId` Album page
-  * `/artists/:artistId/albums/albumId/edit` Edit album form
-  * `/artists/:artistId/albums/new` Upload Album
+  * `/artists/:artistId` Artist page
+  * `/albums/:albumId` Album page
+  * `/albums/:albumId/edit` Edit album form
+  * `/albums/new` Upload Album
