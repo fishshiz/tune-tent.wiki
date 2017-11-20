@@ -19,13 +19,14 @@ Dashboard
 
   * AlbumIndexContainer
     * AlbumItem
+    * TrackItem
 
 User Page
-
-  *BannerPhoto
+  * ProfilePhoto
+  * BioItem
+  * GenreItem
   * AlbumContainer
     * AlbumItem
-    * TrackItem
 
 Album Page
 
@@ -38,6 +39,6 @@ Track Form
 
 User Search
 
-   *UserSearchIndexContainer
+  *UserSearchIndexContainer
      *UserSearchIndex
-       *UserSearchIndexItem
+        *UserSearchIndexItem
