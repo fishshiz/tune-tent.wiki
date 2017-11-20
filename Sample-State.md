@@ -43,8 +43,7 @@ Sample State
       11: {
         id: 11,
         username: "happy camper",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-
-        Parrot-Bird-410144.jpg",
+        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         bio: "We are happy camper, a band from ... blah, blah, blah...",
         facebook: "facebook.com/happycamper"
       }
