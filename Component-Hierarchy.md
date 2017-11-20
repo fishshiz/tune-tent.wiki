@@ -29,16 +29,13 @@ User Page
     * AlbumItem
 
 Album Page
-
   *TrackContainer
     *TrackItem
 
 Track Form
-
    *TrackFormContainer
 
 User Search
-
   *UserSearchIndexContainer
      *UserSearchIndex
         *UserSearchIndexItem
