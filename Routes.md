@@ -14,8 +14,10 @@
 ## API Endpoints
 ---
 ### `users`
-  * `GET /api/users` - Artist Page
+  * `GET /api/users/:userId` - Artist Page
   * `POST /api/users` - Sign Up
+  * `PATCH /api/users/:userId` - Edit Page
+  * `DELETE /api/users/:userId` - Delete Account
 ---
 ### `session`
   * `POST /api/session` - Login
