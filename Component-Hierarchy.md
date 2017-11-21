@@ -5,7 +5,11 @@ Functional Component Hierarchy
  * Root
    * App
      * NavBar
-       * Discover, Upload, Your Site, Logout. (Possibly make Discover a logo, and Your Site a Prof pic?)
+       * Discover (Possibly make this a logo?)
+       * Upload
+       * Your Site (Possibly make this a prof pic?)
+       * Logout
+       * Search Bar
      * MainPage
      * Footer
        * Quote, Github, LinkedIn, my site links
@@ -13,7 +17,7 @@ Functional Component Hierarchy
 Session Form
  * SessionFormContainer
     * SessionForm
-    * Route- `/#/signin` and `/#/signup`
+    * Route- `/#/signup`
     * State- `errors.login`
 
 Dashboard
@@ -29,13 +33,20 @@ User Page
     * AlbumItem
 
 Album Page
-  *TrackContainer
-    *TrackItem
+  * AlbumInfoContainer
+    * AlbumInfo
+    * AlbumImage
+  * TrackContainer
+    * TrackItem
 
-Track Form
-   *TrackFormContainer
+Album Form
+  * AlbumFormContainer
+    * TrackFormContainer
+      *TrackItem
+    * Add Track button
+    * Submit Button
 
 User Search
-  *UserSearchIndexContainer
-     *UserSearchIndex
-        *UserSearchIndexItem
+  * UserSearchIndexContainer
+     * UserSearchIndex
+        * UserSearchIndexItem
