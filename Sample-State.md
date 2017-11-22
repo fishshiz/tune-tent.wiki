@@ -68,7 +68,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
+    session: []
   },
   session: {
     current_user: {
