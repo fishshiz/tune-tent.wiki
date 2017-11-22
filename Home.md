@@ -1,4 +1,4 @@
-Welcome to the tune-tent wiki!
+# Welcome to the tune-tent wiki!
 ![](https://imgur.com/QVEjVOs.png)
 
 # TuneTent Proposal
