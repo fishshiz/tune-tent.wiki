@@ -29,6 +29,8 @@ User Page
   * ProfilePhoto
   * BioItem
   * GenreItem
+  * SocialLinkContainer
+    * SocialLinkItem (only displayed if link given by user via edit form)
   * AlbumContainer
     * AlbumItem
 
@@ -42,7 +44,7 @@ Album Page
 Album Form
   * AlbumFormContainer
     * TrackFormContainer
-      *TrackItem
+      * TrackItem
     * Add Track button
     * Submit Button
 
