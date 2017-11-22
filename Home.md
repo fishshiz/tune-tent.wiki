@@ -3,11 +3,11 @@ Welcome to the tune-tent wiki!
 
 # TuneTent Proposal
 
-[TuneTent Heroku]() (this link doesn't work yet)
+[TuneTent Heroku](https://tune-tent.herokuapp.com/) (this link doesn't work yet)
 
-+ [MVP list](mvp-list)
-+ [Schema](schema)
-+ [Routes](routes)
-+ [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)
++ [MVP list](https://github.com/fishshiz/tune-tent/wiki/MVP-List)
++ [Schema](https://github.com/fishshiz/tune-tent/wiki/Database-Schema)
++ [Routes](https://github.com/fishshiz/tune-tent/wiki/Routes)
++ [Sample State](https://github.com/fishshiz/tune-tent/wiki/Sample-State)
++ [Component Hierarchy]https://github.com/fishshiz/tune-tent/wiki/Component-Hierarchy)
++ [Wireframes](https://github.com/fishshiz/tune-tent/wiki/Wireframes)
