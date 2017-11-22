@@ -9,5 +9,5 @@ Welcome to the tune-tent wiki!
 + [Schema](https://github.com/fishshiz/tune-tent/wiki/Database-Schema)
 + [Routes](https://github.com/fishshiz/tune-tent/wiki/Routes)
 + [Sample State](https://github.com/fishshiz/tune-tent/wiki/Sample-State)
-+ [Component Hierarchy]https://github.com/fishshiz/tune-tent/wiki/Component-Hierarchy)
++ [Component Hierarchy](https://github.com/fishshiz/tune-tent/wiki/Component-Hierarchy)
 + [Wireframes](https://github.com/fishshiz/tune-tent/wiki/Wireframes)
