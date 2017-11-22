@@ -71,9 +71,11 @@
     login: ["Incorrect username/password combination"]
   },
   session: {
-    id: 57,
-    username: "happy_camper",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    current_user: {
+        id: 57,
+        username: "happy_camper",
+        img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    }
   }
 }
 ```
