@@ -27,12 +27,12 @@ Dashboard
 
 User Page
   * ProfilePhoto
-  * BioItem
-  * GenreItem
+  * BioItem (only displayed if bio given by user via edit form)
+  * GenreItem (only displayed if genre given by user via edit form)
   * SocialLinkContainer
     * SocialLinkItem (only displayed if link given by user via edit form)
   * AlbumContainer
-    * AlbumItem
+    * AlbumItem (only displayed if album given by user via upload form)
 
 Album Page
   * AlbumInfoContainer
