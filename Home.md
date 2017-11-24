@@ -3,7 +3,7 @@
 
 # TuneTent Proposal
 
-[TuneTent Heroku](https://tune-tent.herokuapp.com/) (this link doesn't work yet)
+[TuneTent Heroku](https://tune-tent.herokuapp.com/#/signup) (this link doesn't work yet)
 
 + [MVP list](https://github.com/fishshiz/tune-tent/wiki/MVP-List)
 + [Schema](https://github.com/fishshiz/tune-tent/wiki/Database-Schema)
