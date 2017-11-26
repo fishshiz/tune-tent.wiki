@@ -5,8 +5,8 @@
   * `/signup`
   * `/dashboard`
   * `/artists/:artistId` Artist page
+  * `/artists/:artistId/edit` Edit Artist Page
   * `/albums/:albumId` Album page
-  * `/albums/:albumId/edit` Edit album form
   * `/albums/new` Upload Album
 ## HTML
 ---
